@@ -1,8 +1,8 @@
 class Kaku < Formula
   desc "Render Penpot files and write, check and render .kaku drawings"
   homepage "https://github.com/loalf/kaku"
-  url "https://github.com/loalf/kaku/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "472f0bce4d382873bb06802168b9badd97f7f909f8a9d075bd17e2a9f7ea6cb1"
+  url "https://github.com/loalf/kaku/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "505915f297dc381cf0bde3104af2c16e6f045377a21b6d733655b924c888b403"
   license "MIT"
   head "https://github.com/loalf/kaku.git", branch: "master"
 
