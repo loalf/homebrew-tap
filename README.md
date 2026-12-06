@@ -4,11 +4,13 @@ Homebrew formulae by loalf.
 
 ```sh
 brew install loalf/tap/kaku
+brew install loalf/tap/kaku-viewer
 ```
 
 | Formula | What it is |
 |---|---|
 | [kaku](https://github.com/loalf/kaku) | Render Penpot files and write, check and render `.kaku` drawings |
+| [kaku-viewer](https://github.com/loalf/kaku-viewer) | View Kaku drawings |
 
 ## Releasing a new kaku version
 
