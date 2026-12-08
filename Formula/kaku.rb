@@ -17,24 +17,24 @@ class Kaku < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/loalf/kaku/releases/download/v0.1.15/kaku-aarch64-apple-darwin.tar.gz"
-      sha256 "85f8e09f8c78b207db1360675b864340446feb5fbbe1c1f0c730db90ba14ab70"
+      url "https://github.com/loalf/kaku/releases/download/v0.2.0/kaku-aarch64-apple-darwin.tar.gz"
+      sha256 "4d3549122e737a182f90edaedfe8ce925d23d8d6a32782de48e4aa7cd58a309b"
     end
     on_intel do
-      url "https://github.com/loalf/kaku/releases/download/v0.1.15/kaku-x86_64-apple-darwin.tar.gz"
-      sha256 "7e1a89b2a8d87b71ce804a52980d3e7223432e79b037d39f48e81549592bedfc"
+      url "https://github.com/loalf/kaku/releases/download/v0.2.0/kaku-x86_64-apple-darwin.tar.gz"
+      sha256 "c103cc2c4ef656ee4c20044ec3f4a432ddbb0210dced68424cca3d67905763c2"
     end
   end
 
   # Static (musl) binaries, which run on any distribution.
   on_linux do
     on_arm do
-      url "https://github.com/loalf/kaku/releases/download/v0.1.15/kaku-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "43bc7b4e44552732407f19455060cf62eca00e0605ba98de7e84f88e536f777a"
+      url "https://github.com/loalf/kaku/releases/download/v0.2.0/kaku-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1eee6cd36b9ce8fa0bda071ecb92b907ff6b646b508aecd1e9dd597e553676f3"
     end
     on_intel do
-      url "https://github.com/loalf/kaku/releases/download/v0.1.15/kaku-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "52212881aa2b397b9c62f9f565832a33c95694dcb7ea0719db48f454c6f5052e"
+      url "https://github.com/loalf/kaku/releases/download/v0.2.0/kaku-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8c3d576c4d6443bef7ae781799deb5b87e25a7c43702c2471907c036cb48f161"
     end
   end
 
