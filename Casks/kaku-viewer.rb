@@ -3,12 +3,12 @@
 # Casks/kaku-viewer.rb (see .github/workflows/release.yml in loalf/kaku):
 # edit it there, in loalf/kaku.
 cask "kaku-viewer" do
-  version "0.4.1"
-  sha256 "4daa1efd893b4139bc9107c31d54528ad7592796a73c82421091a4a671714211"
+  version "0.5.0"
+  sha256 "a77e2df26511593fa73b48093b04185c21cef72fe79af6ffa7104716d78865dd"
 
   url "https://github.com/loalf/kaku/releases/download/v#{version}/kaku-viewer-macos.zip"
   name "kaku-viewer"
-  desc "Live viewer for .kaku drawings and Penpot files"
+  desc "Live viewer for .kaku drawings"
   homepage "https://github.com/loalf/kaku/tree/master/viewer"
 
   depends_on :macos
