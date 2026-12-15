@@ -6,7 +6,7 @@
 # It installs the release's binary, built for each platform, so installing
 # doesn't compile anything; `--HEAD` builds master with Rust.
 class Kaku < Formula
-  desc "Render Penpot files and write, check and render .kaku drawings"
+  desc "Write, check and render .kaku drawings"
   homepage "https://github.com/loalf/kaku"
   license "MIT"
 
@@ -17,24 +17,24 @@ class Kaku < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/loalf/kaku/releases/download/v0.4.1/kaku-aarch64-apple-darwin.tar.gz"
-      sha256 "0ce26321d8169193f50dcb40e802aa22698c77193215cfe066b5123aca2bbd42"
+      url "https://github.com/loalf/kaku/releases/download/v0.5.0/kaku-aarch64-apple-darwin.tar.gz"
+      sha256 "6502dfa1d5b301b1bb6b04156ffbc860ce37dc5e16600112e69a5f10ca1b7394"
     end
     on_intel do
-      url "https://github.com/loalf/kaku/releases/download/v0.4.1/kaku-x86_64-apple-darwin.tar.gz"
-      sha256 "43a857f35428250734a68007960281d93efd497624ed164968ec4161e24d5efd"
+      url "https://github.com/loalf/kaku/releases/download/v0.5.0/kaku-x86_64-apple-darwin.tar.gz"
+      sha256 "fc64b1d0eba1d1d7a725807c3b7b1dd4b4364acd9e7cadef40a509052d9c6467"
     end
   end
 
   # Static (musl) binaries, which run on any distribution.
   on_linux do
     on_arm do
-      url "https://github.com/loalf/kaku/releases/download/v0.4.1/kaku-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8cd08aab770ffaad6c9290b738091f0eb8776713584affb57c8d549d9d3b8e0e"
+      url "https://github.com/loalf/kaku/releases/download/v0.5.0/kaku-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d0a9ea2319c24431f9482cf9748b67e6aeb0e785ca8401f9b0b50f5e4465a081"
     end
     on_intel do
-      url "https://github.com/loalf/kaku/releases/download/v0.4.1/kaku-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "315253767ec98540b12758bf7b149b6a32fd6d9b7bc0c1289226476d3ab88cd2"
+      url "https://github.com/loalf/kaku/releases/download/v0.5.0/kaku-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "b8577f2a7802b91133d13983fc1596dcdf56f9e28ae8032e0d1e889c24103912"
     end
   end
 
