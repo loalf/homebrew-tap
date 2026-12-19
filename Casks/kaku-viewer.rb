@@ -3,8 +3,8 @@
 # Casks/kaku-viewer.rb (see .github/workflows/release.yml in loalf/kaku):
 # edit it there, in loalf/kaku.
 cask "kaku-viewer" do
-  version "0.5.0"
-  sha256 "a77e2df26511593fa73b48093b04185c21cef72fe79af6ffa7104716d78865dd"
+  version "0.5.1"
+  sha256 "b36df5d7bfd9f6af979d2508e12dc7afdee4d65936f10e83125ee40ff4cbe009"
 
   url "https://github.com/loalf/kaku/releases/download/v#{version}/kaku-viewer-macos.zip"
   name "kaku-viewer"
